@@ -1,31 +1,37 @@
-﻿# 🎰 Prize Draw — Quay Số Trúng Thưởng
+# 🎰 Prize Draw — Quay Số Trúng Thưởng ✅
 
-Chương trình **quay số trúng thưởng** đơn giản viết bằng Python, cho phép quản lý danh sách số điện thoại và rút thăm ngẫu nhiên người chiến thắng.
+## 1. Tên dự án
+**Prize Draw — Quay Số Trúng Thưởng**
 
----
+## 2. Ứng dụng dự án
+Đây là chương trình **quay số trúng thưởng** đơn giản, cho phép quản lý danh sách số điện thoại tham gia và rút thăm ngẫu nhiên để chọn ra người chiến thắng. Ứng dụng phù hợp cho các sự kiện, minigame hoặc chương trình khuyến mãi cần bốc thăm may mắn.
 
-## ✨ Tính năng
+### Tính năng chính
+| # | Chức năng |
+|---|-----------|
+| 1 | ➕ Thêm số điện thoại vào hòm phiếu |
+| 2 | ➖ Xóa số điện thoại khỏi hòm phiếu |
+| 3 | 🎲 Quay số ngẫu nhiên — chọn người trúng thưởng |
+| 4 | 📋 Hiển thị danh sách hòm phiếu theo thời gian thực |
+| 5 | Thoát chương trình |
 
-- ➕ **Thêm SĐT** vào hòm phiếu
-- ➖ **Xóa SĐT** khỏi hòm phiếu
-- 🎲 **Quay số ngẫu nhiên** để chọn ra người trúng thưởng
-- 📋 Hiển thị danh sách hòm phiếu theo thời gian thực
+## 3. Công nghệ
+- **Ngôn ngữ:** Python 3.x
+- **Thư viện:** `random` (thư viện chuẩn, built-in)
+- **Giao diện:** Command Line Interface (CLI)
 
----
+## 4. Hướng dẫn sử dụng
 
-## 🚀 Cách chạy
+### Yêu cầu
+- Đã cài đặt **Python 3.x** trên máy
 
-Yêu cầu: **Python 3.x**
-
-```bash
-python main.py
-```
-
----
-
-## 📖 Hướng dẫn sử dụng
-
-Sau khi chạy chương trình, chọn chức năng theo menu:
+### Các bước chạy chương trình
+1. Mở terminal tại thư mục chứa project
+2. Chạy lệnh:
+   ```bash
+   python main.py
+   ```
+3. Chọn chức năng theo menu hiển thị:
 
 | Lựa chọn | Chức năng |
 |----------|-----------|
@@ -34,13 +40,5 @@ Sau khi chạy chương trình, chọn chức năng theo menu:
 | `3` | Quay số ngẫu nhiên — chọn người trúng thưởng 🎉 |
 | `4` | Thoát chương trình |
 
----
-
-## 🛠️ Công nghệ
-
-- **Ngôn ngữ:** Python 3
-- **Thư viện:** `random` (built-in)
-
----
-
-> Made with ath353
+## 5. Tác giả
+- ath353
